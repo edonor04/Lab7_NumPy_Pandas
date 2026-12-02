@@ -1,0 +1,16 @@
+SENSITIVITY ANALYSIS REPORT
+Student: Donor
+Student ID: TUPM-26-7923
+Random Seed: 267923
+Selected Features: Feature_059, Feature_118, Feature_175, Feature_423, Feature_558
+Bootstrap Repetitions: 230
+Largest Change in Mean Difference: Feature_423 (0.0150)
+Features with Changed Difference Sign: None
+Features with Changed Ranking: None
+Reproducibility Verified: True
+
+Interpretation Notes:
+- Mean differences are Fail minus Pass; a positive value means higher Fail mean.
+- A 95% percentile CI that excludes zero suggests a stable group difference for that strategy.
+- Median imputation can shrink variability and pull means toward the median.
+- Differences do not establish failure causes.
